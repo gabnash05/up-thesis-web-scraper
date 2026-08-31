@@ -1,0 +1,174 @@
+{
+  "sources": [
+    "https://dl.acm.org/ccs",
+    "https://csed.acm.org/knowledge-areas/"
+  ],
+  "categories": {
+    "algorithmic_foundations": [
+      "algorithm", "algorithmic", "data structure", "computational complexity",
+      "complexity theory", "automata theory", "formal language", "graph theory",
+      "combinatorial optimization", "approximation algorithm", "randomized algorithm",
+      "distributed algorithm", "online algorithm", "computational geometry",
+      "constraint satisfaction", "operations research", "heuristic search",
+      "metaheuristic", "genetic algorithm", "evolutionary algorithm"
+    ],
+    "artificial_intelligence": [
+      "artificial intelligence", "machine learning", "deep learning", "neural network",
+      "foundation model", "large language model", "generative ai", "expert system",
+      "knowledge representation", "automated reasoning", "intelligent agent",
+      "multi agent system", "reinforcement learning", "supervised learning",
+      "unsupervised learning", "self supervised learning", "transfer learning",
+      "federated learning", "few shot learning", "computer vision", "image recognition",
+      "object detection", "semantic segmentation", "natural language processing",
+      "speech recognition", "speech synthesis", "machine translation",
+      "information extraction", "sentiment analysis", "recommender system",
+      "recommendation system", "pattern recognition", "fuzzy logic", "fuzzy system",
+      "knowledge graph", "ontology learning", "data mining", "predictive analytics"
+    ],
+    "architecture_and_hardware": [
+      "computer architecture", "processor architecture", "microarchitecture",
+      "instruction set architecture", "microprocessor", "microcontroller",
+      "embedded system", "embedded computing", "system on chip", "soc design",
+      "field programmable gate array", "fpga", "application specific integrated circuit",
+      "asic", "digital logic", "logic circuit", "computer hardware", "hardware accelerator",
+      "memory hierarchy", "cache memory", "quantum computing", "quantum computer",
+      "neuromorphic computing", "reconfigurable computing", "edge computing",
+      "wearable computing", "ubiquitous computing", "pervasive computing"
+    ],
+    "data_management": [
+      "database", "database management", "relational database", "nosql",
+      "data science", "data analytics", "data analysis", "data driven",
+      "data warehouse", "data lake", "data engineering", "data pipeline",
+      "data integration", "data modeling", "data model", "query processing",
+      "information retrieval", "search engine", "web search", "semantic web",
+      "linked data", "knowledge base", "big data", "stream processing",
+      "data governance", "data provenance", "data quality", "data visualization",
+      "business intelligence", "online analytical processing", "olap"
+    ],
+    "programming_languages": [
+      "programming language", "compiler", "interpreter", "program analysis",
+      "static analysis", "dynamic analysis", "type system", "type theory",
+      "program semantics", "domain specific language", "functional programming",
+      "logic programming", "object oriented programming", "concurrent programming",
+      "visual programming", "source code", "code generation", "program synthesis",
+      "python", "java", "javascript", "typescript", "c++", "c#", "matlab",
+      "runtime system", "virtual machine", "garbage collection", "debugger"
+    ],
+    "graphics_and_media": [
+      "computer graphics", "computer animation", "3d rendering", "rendering engine",
+      "image processing", "digital image processing", "video processing",
+      "multimedia system", "visual computing", "geometric modeling", "ray tracing",
+      "virtual reality", "augmented reality", "mixed reality", "extended reality",
+      "game engine", "game development", "computer game", "procedural generation",
+      "visualization", "scientific visualization", "information visualization"
+    ],
+    "human_computer_interaction": [
+      "human computer interaction", "user interface", "user experience", "ux design",
+      "interaction design", "usability", "accessibility technology", "assistive technology",
+      "inclusive design", "participatory design", "user centered design",
+      "human centered computing", "gesture recognition", "eye tracking",
+      "brain computer interface", "tangible interface", "conversational interface",
+      "voice user interface", "computer supported cooperative work", "social computing",
+      "affective computing"
+    ],
+    "networking_and_communications": [
+      "computer network", "network protocol", "internet protocol", "wireless network",
+      "mobile network", "sensor network", "software defined network",
+      "network function virtualization", "network security", "network management",
+      "network performance", "routing protocol", "internet of things", "iot",
+      "industrial internet of things", "iiot", "cyber physical system",
+      "cloud computing", "fog computing", "vehicular network", "ad hoc network",
+      "delay tolerant network", "optical network", "telecommunication",
+      "digital communication", "wireless communication", "satellite communication",
+      "5g", "6g", "network simulation"
+    ],
+    "operating_and_distributed_systems": [
+      "operating system", "kernel", "file system", "device driver", "virtualization",
+      "containerization", "distributed system", "parallel computing", "concurrent system",
+      "high performance computing", "cluster computing", "grid computing",
+      "distributed computing", "serverless computing", "middleware", "microservice",
+      "service oriented architecture", "fault tolerant system", "real time system",
+      "resource scheduling", "load balancing", "distributed ledger", "blockchain"
+    ],
+    "security_and_privacy": [
+      "cybersecurity", "computer security", "information security", "data security",
+      "privacy preserving", "privacy protection", "cryptography", "cryptographic",
+      "encryption", "homomorphic encryption", "post quantum cryptography",
+      "authentication", "authorization", "access control", "identity management",
+      "intrusion detection", "intrusion prevention", "malware", "ransomware",
+      "digital forensics", "computer forensics", "vulnerability detection",
+      "penetration testing", "secure coding", "security protocol", "threat modeling",
+      "anomaly detection", "biometric authentication", "steganography",
+      "differential privacy", "zero knowledge proof", "trusted computing"
+    ],
+    "software_development": [
+      "software", "software development", "software engineering", "software architecture",
+      "software design", "software testing", "software verification", "software validation",
+      "requirements engineering", "version control", "continuous integration",
+      "continuous delivery", "devops", "site reliability engineering", "api development",
+      "web application", "web development", "website development", "mobile application",
+      "mobile app", "android application", "ios application", "desktop application",
+      "information system", "management information system", "decision support system",
+      "content management system", "learning management system", "enterprise system",
+      "prototype system", "system development", "application development",
+      "full stack", "frontend", "backend", "open source software"
+    ],
+    "specialized_platforms": [
+      "robotics", "robot", "autonomous system", "autonomous vehicle", "drone",
+      "unmanned aerial vehicle", "uav", "industrial automation", "automation system",
+      "control system", "intelligent control", "process control",
+      "programmable logic controller", "plc", "scada", "mechatronics",
+      "digital twin", "smart home", "smart building", "smart city", "smart grid",
+      "additive manufacturing software", "3d printing system"
+    ],
+    "signal_and_information_processing": [
+      "signal processing", "digital signal processing", "speech processing",
+      "audio processing", "biomedical signal processing", "biosignal processing",
+      "time series analysis", "spectral analysis", "filter design", "sensor fusion",
+      "remote sensing", "lidar", "radar", "sonar", "geographic information system",
+      "gis", "spatial computing", "geospatial analysis", "location based service"
+    ],
+    "computational_science": [
+      "computational science", "scientific computing", "numerical analysis",
+      "numerical method", "computer simulation", "computational modeling",
+      "computational model", "mathematical modeling", "simulation", "simulation model",
+      "monte carlo simulation", "finite element analysis", "finite element method",
+      "computational fluid dynamics", "high performance simulation",
+      "optimization model", "digital simulation", "agent based modeling"
+    ],
+    "applied_computing": [
+      "bioinformatics", "computational biology", "computational chemistry",
+      "computational physics", "computational linguistics", "health informatics",
+      "medical informatics", "clinical informatics", "nursing informatics",
+      "educational technology", "e learning", "learning analytics", "digital learning",
+      "financial technology", "fintech", "computational finance", "algorithmic trading",
+      "legal informatics", "digital humanities", "computational social science",
+      "agricultural informatics", "precision agriculture", "smart agriculture",
+      "environmental informatics", "urban informatics", "transportation informatics",
+      "library information system", "electronic commerce", "e commerce",
+      "electronic government", "e government", "civic technology", "community technology",
+      "information and communication technology", "ict", "digital transformation"
+    ],
+    "web_and_information_technology": [
+      "world wide web", "web technology", "web service", "semantic technology",
+      "cloud service", "internet application", "information technology",
+      "computerization", "digital platform", "online platform", "digital system",
+      "computer based", "computer aided", "computer assisted", "technology enabled",
+      "technology based", "electronic system", "online system"
+    ],
+    "theory_and_formal_methods": [
+      "formal method", "formal verification", "model checking", "theorem proving",
+      "computability", "information theory", "coding theory", "game theory",
+      "logic in computer science", "discrete mathematics", "category theory",
+      "formal specification", "temporal logic", "process calculus"
+    ],
+    "computing_society_and_profession": [
+      "computing ethics", "computer ethics", "ai ethics", "algorithmic bias",
+      "digital privacy", "digital divide", "technology adoption", "technology acceptance",
+      "information technology governance", "it governance", "computing education",
+      "computer science education", "programming education", "digital literacy",
+      "media literacy", "online misinformation", "content moderation",
+      "social media analysis", "human ai interaction"
+    ]
+  }
+}
